@@ -1,0 +1,109 @@
+1. Core JavaScript Fundamentals (10)
+
+What is the difference between var, let, and const?
+
+Explain JavaScript closures with an example.
+
+What is the difference between synchronous and asynchronous code?
+
+What are promises in JavaScript? How do they differ from callbacks?
+
+Explain async/await in JavaScript.
+
+What is the difference between == and ===?
+
+How does the JavaScript event loop work?
+
+What are arrow functions and how are they different from normal functions?
+
+Explain destructuring assignment in JavaScript with an example.
+
+What are higher-order functions? Give one example.
+
+2. Node.js Basics (10)
+
+What is Node.js and how is it different from JavaScript in the browser?
+
+What is the difference between CommonJS (require) and ES Modules (import)?
+
+What is the role of package.json in a Node.js project?
+
+What is the difference between dependencies and devDependencies?
+
+What is the purpose of the node_modules folder?
+
+Explain the use of the Node.js fs (File System) module.
+
+How does the Node.js event-driven architecture work?
+
+What are streams in Node.js? Give an example.
+
+What is the purpose of the process object in Node.js?
+
+How do you handle errors in Node.js applications?
+
+3. Express.js & APIs (10)
+
+What is Express.js and why is it used?
+
+How do you create a simple REST API in Express?
+
+Explain the difference between app.use() and app.get()/app.post().
+
+What are middleware functions in Express.js?
+
+How do you handle 404 errors in Express?
+
+How do you parse incoming JSON data in Express?
+
+What is the difference between query parameters and route parameters in Express?
+
+How do you enable CORS in an Express app?
+
+What are the differences between res.send() and res.json()?
+
+How would you implement rate limiting in an Express API?
+
+4. Databases & Authentication (10)
+
+How do you connect Node.js with MongoDB using Mongoose?
+
+What is the difference between SQL and NoSQL databases?
+
+How do you define a schema and model in Mongoose?
+
+How do you perform CRUD operations in MongoDB using Mongoose?
+
+What is the difference between findOne() and findById() in Mongoose?
+
+What is JWT (JSON Web Token) and why is it used?
+
+How do you implement authentication in a Node.js application?
+
+What is the difference between authentication and authorization?
+
+How do you store passwords securely in a database?
+
+How do you handle user sessions in Express applications?
+
+5. Practical / Scenario-based & HR (10)
+
+How would you design a login API in Node.js + Express?
+
+If your API becomes slow, how would you debug the issue?
+
+How would you implement file upload functionality in Node.js?
+
+How do you secure your API endpoints?
+
+What are some best practices for writing clean and maintainable Node.js code?
+
+How do you test your Node.js APIs?
+
+Can you explain the difference between Monolithic and Microservices architecture?
+
+Imagine you deployed a Node.js app and it crashed — what steps would you take?
+
+What are some common Node.js design patterns you know?
+
+Where do you see yourself improving in the next 6 months as a Node.js developer?
